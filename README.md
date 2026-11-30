@@ -10,6 +10,7 @@ cp -r claude-skills/skills/instagram/ig-* ~/.claude/skills/
 cp -r claude-skills/skills/anthropic/* ~/.claude/skills/
 cp -r claude-skills/skills/brag/brag ~/.claude/skills/
 cp -r claude-skills/skills/remotion/remotion-motion-graphics ~/.claude/skills/
+cp -r claude-skills/skills/karpathy/karpathy-guidelines ~/.claude/skills/
 ```
 
 Copy only the folders you want. Each folder with a `SKILL.md` is one skill.
@@ -49,6 +50,14 @@ From [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remot
 | skill | what it does |
 | --- | --- |
 | `remotion-motion-graphics` | Create and edit professional motion graphics videos with Remotion (React-based video) |
+
+## Karpathy guidelines (`skills/karpathy/`)
+
+From [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills), MIT license (see `skills/karpathy/LICENSE`). Four coding rules: think before coding, simplicity first, surgical changes, goal-driven execution.
+
+| skill | what it does |
+| --- | --- |
+| `karpathy-guidelines` | Behavioral guidelines to reduce common LLM coding mistakes |
 
 ## Anthropic example skills (`skills/anthropic/`)
 
