@@ -11,9 +11,22 @@ cp -r claude-skills/skills/anthropic/* ~/.claude/skills/
 cp -r claude-skills/skills/brag/brag ~/.claude/skills/
 cp -r claude-skills/skills/remotion/remotion-motion-graphics ~/.claude/skills/
 cp -r claude-skills/skills/karpathy/karpathy-guidelines ~/.claude/skills/
+cp -r claude-skills/skills/rogo-design/rogo-design ~/.claude/skills/
 ```
 
 Copy only the folders you want. Each folder with a `SKILL.md` is one skill.
+
+## Rogo design (`skills/rogo-design/`)
+
+My own design system, from the Rogo workspace prototype at lakzh7.art/rogo. It covers:
+
+- **Look:** warm greys, one deep green, Libre Baskerville for voice and Inter for work, smooth shadow rings in place of borders.
+- **Motion:** calm fades and glides.
+- **Pieces:** frosted agent orbs, flat pixel loading bars, and Felix, the lead-agent orb in a beret.
+
+| skill | what it does |
+| --- | --- |
+| `rogo-design` | Build or restyle dashboards, inboxes and agent screens in the Rogo look. Ships the tokens CSS, screen recipes and the Felix component |
 
 ## Instagram (`skills/instagram/`)
 
