@@ -53,14 +53,15 @@ Recipes for each kind of screen. Class names come from `tokens.css`.
 
 ## Agents ecosystem (Felix)
 
-Felix (`Felix.jsx`) is the lead agent who oversees every other agent. He's a green glass orb in a clear rim with a small black beret tipped over the top-right. Use him for oversight; ordinary agents use `.rg-orb`.
+Felix (`Felix.jsx`) is the lead agent who oversees every other agent. He's a green glass orb (no rim, no white stroke) with a small black beret slanted about 32° over the top-right. Use him for oversight; ordinary agents use `.rg-orb`.
 
 1. **Hero card**, in two columns:
    - **Left**: Felix (64px) with his name and "Lead agent · oversees N agents". Below that, a pale green note in Felix's voice ("4 of 6 agents are running. Covenant watcher is waiting on a data connection, so I'm holding it."), then four KPIs: runs today, clean runs %, average run, need you (amber when above 0).
    - **Right**: a map. Felix (88px) sits in the centre and the agents sit on a ring around him: 36px orbs with a small pill label. Draw the links in an SVG with `viewBox="0 0 100 100" preserveAspectRatio="none"` and `vector-effect: non-scaling-stroke`, and place the nodes as HTML at the same % coordinates.
      - Links to live agents are dashed and flow (`stroke-dashoffset` loop). Links to paused agents are dotted and pale.
      - When an agent finishes a run, a dot travels from it into Felix by animating `left`/`top` from the agent's % to 50%. The dot is green when the run is clean and amber when it was flagged or retried.
-     - Clicking a node selects that agent.
+     - Centre each **orb** on its point (the node is just the orb; the label hangs below it with `position: absolute; top: 100%`), so every link ends exactly in the middle of its orb.
+     - Clicking a node selects that agent. Selection stays quiet: no green fill and no green ring. The orb scales to 1.12 inside a soft white halo, its label turns ink on a white pill, and its link goes a slightly darker grey.
 2. **Fleet card**: one row per agent with:
    - its orb, name, and the step it is on *right now* (fade in each new step);
    - a 3px progress line, the runs count, the state pill, and a ⋯ menu (Run now, Pause/Resume, Remove).

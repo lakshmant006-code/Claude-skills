@@ -79,19 +79,18 @@
 
 /* ── Felix: the lead agent. Green glass orb in a clear rim, beret top-right (see Felix.jsx) ── */
 .rg-felix { position: relative; display: inline-block; flex-shrink: 0; border-radius: 50%;
-  background: linear-gradient(165deg, #ffffff 0%, #e7efeb 38%, #f6faf8 70%, #dfe9e4 100%);
-  box-shadow: 0 1px 1px rgba(255,255,255,.9) inset, 0 -1px 2px rgba(31,79,62,.18) inset, 0 6px 16px -4px rgba(25,70,54,.28), 0 1px 3px rgba(25,70,54,.12); }
-.rg-felix-core { position: absolute; inset: 7%; border-radius: 50%; overflow: hidden;
+  box-shadow: 0 8px 18px -6px rgba(25,70,54,.35), 0 2px 4px rgba(25,70,54,.12); } /* no rim, no white stroke */
+.rg-felix-core { position: absolute; inset: 0; border-radius: 50%; overflow: hidden;
   background: radial-gradient(95% 70% at 50% 108%, rgba(232,245,238,.95) 0%, rgba(190,222,207,.75) 26%, rgba(110,164,141,.2) 52%, transparent 66%),
               radial-gradient(120% 100% at 50% 0%, #1b5a44 0%, #2c6e56 35%, #5f9a82 62%, #a9cdbd 86%, #d8ebe2 100%);
-  box-shadow: 0 0 0 1px rgba(255,255,255,.55), inset 0 2px 6px rgba(6,40,28,.45), inset 0 -6px 12px rgba(255,255,255,.35); }
-.rg-felix-shine { position: absolute; inset: 7%; border-radius: 50%; pointer-events: none;
+  box-shadow: inset 0 2px 6px rgba(6,40,28,.45), inset 0 -6px 12px rgba(255,255,255,.35); }
+.rg-felix-shine { position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
   background: radial-gradient(40% 14% at 70% 9%, rgba(255,255,255,.85), transparent 70%), radial-gradient(9% 22% at 92% 34%, rgba(255,255,255,.7), transparent 75%), radial-gradient(60% 30% at 34% 18%, rgba(255,255,255,.16), transparent 70%); }
 .rg-felix.is-live .rg-felix-core { animation: rg-felix-breathe 5.5s ease-in-out infinite; }
 @keyframes rg-felix-breathe { 0%, 100% { filter: brightness(1) saturate(1); } 50% { filter: brightness(1.07) saturate(1.08); } }
-.rg-felix-beret { position: absolute; top: -12%; right: -8%; transform: rotate(17deg); transform-origin: 30% 80%; filter: drop-shadow(0 2px 2px rgba(0,0,0,.22)); }
+.rg-felix-beret { position: absolute; top: -10%; right: -12%; transform: rotate(32deg); transform-origin: 30% 80%; filter: drop-shadow(0 2px 2px rgba(0,0,0,.22)); }
 .rg-felix.is-live .rg-felix-beret { animation: rg-beret 6s ease-in-out infinite; }
-@keyframes rg-beret { 0%, 100% { transform: rotate(17deg); } 50% { transform: rotate(13deg) translateY(-1px); } }
+@keyframes rg-beret { 0%, 100% { transform: rotate(32deg); } 50% { transform: rotate(28deg) translateY(-1px); } }
 
 /* ── motion ── */
 @keyframes rg-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }

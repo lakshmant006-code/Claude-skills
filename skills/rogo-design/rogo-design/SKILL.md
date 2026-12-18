@@ -11,7 +11,7 @@ Before writing any UI, read `references/tokens.css` (paste it in, then build on 
 
 ## The rules
 
-1. **Quiet by default.** White `#fff` canvas, warm greys, one accent: green `#2f5d50`. Amber `#a8742a` means "needs you". Colour appears only to show state.
+1. **Quiet by default.** White `#fff` canvas, warm greys, one accent: green `#2f5d50`. Amber `#a8742a` means "needs you". Colour appears only to show state. Selection is not a state to paint green: show it with a lift, a white halo, or ink text.
 2. **Serif for voice, sans for work.** Page titles, section titles and big numbers use Libre Baskerville at weight 400. Everything you read or act on uses Inter. Use sentence case everywhere. Numbers that change get `font-variant-numeric: tabular-nums`.
 3. **Short copy.** One line of explanation at most. No eyebrows, no marketing lines, no exclamation marks. Use labels like "Runs today", not "Total Executions".
 4. **Rings, not borders.** A raised surface is `border: 0` plus an `--ssr-*` shadow, and every shadow ends in a 1px `rgba(0,0,0,.06)` ring. Never put a border and a shadow on the same element. Flat panels (KPI tiles, inset boxes) get a `--rg-line` border and no shadow.
